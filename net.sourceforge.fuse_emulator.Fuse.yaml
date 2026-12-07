@@ -29,33 +29,18 @@ cleanup:
   - /share/icons/hicolor/icon-theme.cache
   - /share/man
 modules:
-  # Audiofile is used for loading Spectrum data from WAV files
-  - name: libaudiofile
-    config-opts:
-      - --disable-docs
-      - --disable-examples
-      - --disable-flac
-      - --disable-static
-    sources:
-      - type: archive
-        url: http://audiofile.68k.org/audiofile-0.3.6.tar.gz
-        sha256: cdc60df19ab08bfe55344395739bb08f50fc15c92da3962fac334d3bff116965
-      - type: patch
-        path: audiofile-build.patch
-    cleanup:
-      - /bin
   # Library to handle Spectrum snapshots, tapes and other files
   - name: libspectrum
     sources:
       - type: archive
-        url: https://download.sourceforge.net/project/fuse-emulator/libspectrum/1.8.0/libspectrum-1.8.0.tar.gz
-        sha256: 3a3322f906f054987163c2e9707160b7cda302ee46d64111c7cb6ec33adc9d04
+        url: https://download.sourceforge.net/project/fuse-emulator/libspectrum/1.9.0/libspectrum-1.9.0.tar.gz
+        sha256: 83c2a19de021d3a69453e1a1a1782cf5ab8330724d7459c14daa588005a23049
   # Misc utilities (not needed if you simply want to run Fuse)
   - name: fuse-utils
     sources:
       - type: archive
-        url: https://download.sourceforge.net/project/fuse-emulator/fuse-utils/1.5.1/fuse-utils-1.5.1.tar.gz
-        sha256: 8644d8b6753b69864d6596acf995bdf100aa093a3c1bd6ba4308206a142931ed
+        url: https://download.sourceforge.net/project/fuse-emulator/fuse-utils/1.5.2/fuse-utils-1.5.2.tar.gz
+        sha256: 78f4845b23ac2065375846bbf7d3a18a52840d729657204719ef1b7abc209194
   # The SDL version of the emulator
   - name: fuse-sdl
     config-opts:
@@ -73,8 +58,8 @@ modules:
          /app/share/applications/net.sourceforge.fuse_emulator.Fuse.SDL.desktop
     sources:
       - type: archive
-        url: https://download.sourceforge.net/project/fuse-emulator/fuse/1.10.1/fuse-1.10.1.tar.gz
-        sha256: f57cd30f15bac6fb7a873b0ee406eb0014617691f665caa01d001624b4953e97
+        url: https://download.sourceforge.net/project/fuse-emulator/fuse/1.10.2/fuse-1.10.2.tar.gz
+        sha256: 6f46ea54af78d0baaf86c5c27238d8bad98e5bf1b4ba6f31a3072e32ef9b429f
       - type: script
         dest-filename: autogen.sh
         commands:
@@ -88,8 +73,8 @@ modules:
     rm-configure: true
     sources:
       - type: archive
-        url: https://download.sourceforge.net/project/fuse-emulator/fuse/1.10.1/fuse-1.10.1.tar.gz
-        sha256: f57cd30f15bac6fb7a873b0ee406eb0014617691f665caa01d001624b4953e97
+        url: https://download.sourceforge.net/project/fuse-emulator/fuse/1.10.2/fuse-1.10.2.tar.gz
+        sha256: 6f46ea54af78d0baaf86c5c27238d8bad98e5bf1b4ba6f31a3072e32ef9b429f
       - type: script
         dest-filename: autogen.sh
         commands:
